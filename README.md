@@ -1,0 +1,2 @@
+# LCC
+membuat website LCC
